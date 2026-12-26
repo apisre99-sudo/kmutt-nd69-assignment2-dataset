@@ -1,6 +1,6 @@
 # KMUTT ND69 — Assignment #2: Data Collection
 
-**ผู้จัดทำ:** [อภิชาติ 5901]
+**ผู้จัดทำ:** [อภิชาติ]
 
 ## 1. Voice Commands Dataset (`voice_dataset/`)
 - **Hardware:** ES3C28P (ES8311 MEMS Mic, 16 kHz, 16-bit Mono PCM, 1.0 s `.wav`)
